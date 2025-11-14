@@ -1,42 +1,98 @@
 #root {
-  max-width: 1280px;
+  width: 100%;
+  min-height: 100vh;
   margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.app-shell {
+  width: min(420px, 100%);
+  padding: 2.5rem;
+  border-radius: 18px;
+  background: #101828;
+  color: #f8fafc;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.45);
+  text-align: left;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.app-shell h1 {
+  margin: 0 0 1.75rem;
+  font-size: 2rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.sum-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
 }
 
-.card {
-  padding: 2em;
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-weight: 600;
+  color: #cbd5f5;
 }
 
-.read-the-docs {
-  color: #888;
+.sum-form input {
+  border: 1px solid #334155;
+  border-radius: 10px;
+  background: #0f172a;
+  color: #f8fafc;
+  padding: 0.65rem 0.85rem;
+  font-size: 1rem;
+}
+
+.sum-form input:focus {
+  outline: 2px solid #38bdf8;
+  outline-offset: 1px;
+}
+
+.sum-form button {
+  border-radius: 10px;
+  border: none;
+  padding: 0.85rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #38bdf8, #6366f1);
+  color: #fff;
+  cursor: pointer;
+  transition: opacity 150ms ease-in-out, transform 150ms ease-in-out;
+}
+
+.sum-form button:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+
+.sum-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.status-area {
+  min-height: 2rem;
+  margin-top: 1.5rem;
+}
+
+.status {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.status.success {
+  color: #4ade80;
+}
+
+.status.error {
+  color: #f87171;
+}
+
+.status.info {
+  color: #bae6fd;
 }
